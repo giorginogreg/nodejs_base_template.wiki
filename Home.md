@@ -26,6 +26,7 @@ Moduli e dipendenze usate:
 - Jest
 - Database Postgres
 - Prisma
+- Typescript
 
 # Concetti usati
 - Controller
