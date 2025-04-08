@@ -1,3 +1,8 @@
+# Goal
+- Creazione API CRUD per gestione entità, con test integrati
+- (opz.) creazione swagger API
+
+
 In questo template verranno creati due modelli / domini base:
 - Utente
 - Pagina
