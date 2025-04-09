@@ -39,3 +39,7 @@ Moduli e dipendenze usate:
 - Service
 - Repository
 
+
+---
+
+Creare controller, services, router, inserire server.ts
